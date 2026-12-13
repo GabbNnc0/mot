@@ -1,0 +1,5 @@
+@import "tailwindcss";
+@keyframes pop { 0% { transform: scale(.5); opacity: 0 } 100% { transform: scale(1); opacity: 1 } }
+.pop { animation: pop .4s cubic-bezier(.2, 1.4, .4, 1) }
+body { background: radial-gradient(900px 500px at 50% -10%, #1d1b4b 0%, #070a14 60%); color: #e8ecff; font-family: ui-rounded, "Segoe UI", system-ui, sans-serif; min-height: 100dvh }
+@media (prefers-reduced-motion: reduce) { .pop { animation: none } }
